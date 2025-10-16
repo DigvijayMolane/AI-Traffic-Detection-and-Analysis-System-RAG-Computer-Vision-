@@ -1,0 +1,14 @@
+# core CV
+ultralytics
+opencv-python
+numpy
+
+# RAG (optional features)
+langchain
+sentence-transformers
+faiss-cpu
+transformers
+
+# utilities
+fpdf
+pandas

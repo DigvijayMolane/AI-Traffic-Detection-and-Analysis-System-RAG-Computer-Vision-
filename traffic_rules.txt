@@ -1,0 +1,5 @@
+Rule 1: Jumping a red light is punishable with a fine of ₹1000 as per Section 184 of the Motor Vehicle Act.
+Rule 2: Not wearing a seatbelt incurs a ₹500 fine.
+Rule 3: Over-speeding attracts a penalty of ₹2000.
+Rule 4: Vehicles must stop behind the stop line at traffic signals.
+Rule 5: Two-wheelers without helmets are fined ₹500.
